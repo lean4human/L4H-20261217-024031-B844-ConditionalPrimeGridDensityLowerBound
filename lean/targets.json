@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-024031-B844-ConditionalPrimeGridDensityLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "14e71cdedf132908b4e59c66064f457900acf7834e70fcd4584bb0d329b4558f",
+      "source": {
+        "revision": "f1fe51363e488c24a72056d353d1c50f0f08a0ce",
+        "path": "README.md",
+        "sha256": "7b7517f88a85d30f0581a25ba30d57b08784ae74fdbbab98c7f2d98b927a5e84",
+        "authors": [
+          "Sungchul Lee"
+        ],
+        "locator": "Section 1.2, Theorem 1.4, equation (5), p. 3. Proof in Section 6, pp. 11–12. Conditional on Conjecture 6.1, p. 11.",
+        "prior_credit": "Sungchul Lee proves the conditional construction in Theorem 1.4 using the quantitative Hardy–Littlewood prime-tuples conjecture as formulated in Conjecture 6.1. Ernst Gabor Straus posed the broader question of optimal density."
+      },
+      "reading": {
+        "en": {
+          "statement": "Straus’s Erdős Problem 432 asks how dense the sumset of two infinite sets of positive integers can be when its distinct elements are pairwise coprime. The optimal growth in that broader problem remains open here.\n\nProve Sungchul Lee’s conditional Theorem 1.4. Assume the fixed-tuple quantitative Hardy–Littlewood prime-tuples conjecture stated below as Conjecture 6.1. For every function $\\omega:[1,\\infty)\\to[1,\\infty)$ with $\\omega(x)\\to\\infty$ as $x\\to\\infty$, there exist infinite sets $A,B$ of positive integers forming a prime grid such that, for every real $X\\ge 2$, some real $x\\ge X$ satisfies\n$$\nS_{A,B}(x)\\ge \\frac{x}{(\\log x)^{\\omega(x)}}.\n$$\nThe same pair $A,B$ works at all these scales for the given $\\omega$. Equivalently, the inequality holds along a sequence $x_j\\to\\infty$.",
+          "title": "Lee’s conditional lower bound for the counting function of infinite prime grids",
+          "value": "The quantitative prime-tuples hypothesis yields a prime grid for each prescribed divergence rate, with the stated lower bound at arbitrarily large real cutoffs."
+        },
+        "zh": {
+          "statement": "Straus 所提 Erdős 第 432 题问，两个无限正整数集的和集在不同元素两两互素时，最多能有多密。这个更一般问题的最优增长仍待确定。\n\n证明 Sungchul Lee 的条件性定理 1.4。假设下文猜想 6.1 所述的固定元组定量 Hardy–Littlewood 素数元组猜想。对每个满足 $\\omega(x)\\to\\infty$（$x\\to\\infty$）的函数 $\\omega:[1,\\infty)\\to[1,\\infty)$，存在构成素数网格的两个无限正整数集 $A,B$，使得对每个实数 $X\\ge 2$，都存在实数 $x\\ge X$ 满足\n$$\nS_{A,B}(x)\\ge \\frac{x}{(\\log x)^{\\omega(x)}}.\n$$\n对于给定的 $\\omega$，所有这些尺度共用同一对 $A,B$。等价地，该不等式在某个趋于无穷的序列 $x_j$ 上成立。",
+          "title": "Sungchul Lee 关于无限素数网格计数函数的条件性下界",
+          "value": "在定量素数元组猜想下，每个给定的发散函数都对应一个素数网格，使其计数在任意大的实数尺度达到所述下界。"
+        }
+      }
+    }
+  }
 }
